@@ -9,11 +9,11 @@ the top-30 robots by Local EPA.
 
 | Item | Count |
 |---|---|
-| Robots | 88 |
-| Downloadable CAD | 68 |
-| Technical binder or code only | 2 |
-| No public design material (top 30 only) | 18 |
-| Subsystem profiles | 46 |
+| Robots | 92 |
+| Downloadable CAD | 72 |
+| Technical binder or code only | 3 |
+| No public design material (top 30 only) | 17 |
+| Subsystem profiles | 69 |
 | Study picks | 29 |
 
 ## Sources
