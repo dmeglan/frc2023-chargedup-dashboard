@@ -27,4 +27,4 @@ Each entry states only what the team's public material says. "Unconfirmed" means
 material does not state the detail. To correct an entry, post in the Chief Delphi thread for
 these dashboards. A correction from a team member is applied as written.
 
-Last full research pass: 2026-10-17.
+Last full research pass: 2026-10-17. Last update: 2026-12-25.
